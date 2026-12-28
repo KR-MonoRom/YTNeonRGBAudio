@@ -18,12 +18,12 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y fakeroot build-essential clang lld llvm git curl unzip xz-utils perl
 
-      - name: Setup Theos & iOS SDK
+      - name: Setup Theos, Toolchain & iOS SDK
         run: |
-          git clone --recursive https://github.com $HOME/theos
-          mkdir -p $HOME/theos/sdks
+          git clone --recursive https://github.com/theos/theos.git $HOME/theos
+          mkdir -p $HOME/theos/sdks $HOME/theos/toolchain/linux/iphone
           curl -L https://github.com | tar -xJ -C $HOME/theos/sdks
-          curl -L https://github.com | tar --lzma -x -C $HOME/theos/toolchain/
+          curl -L https://github.com | tar --lzma -x -C $HOME/theos/toolchain/linux/iphone
 
       - name: Fix Line Endings (CRLF to LF)
         run: |
