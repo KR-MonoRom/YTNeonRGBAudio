@@ -1,0 +1,10 @@
+Package: com.monorom.ytneonrgbaudio
+Name: YTNeonRGBAudio
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Neon RGB audio-reactive bottom visualizer engine for YouTube with 6 customizable styles.
+Maintainer: Monorom
+Author: Monorom
+Section: Monorom
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
+Icon: file:///Library/Application%20Support/YTNeonRGBAudio/icon.png
